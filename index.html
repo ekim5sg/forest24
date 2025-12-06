@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>24 Hours in the Forest</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Trunk will copy sounds/ into dist/sounds -->
+    <link data-trunk rel="copy-dir" href="sounds" />
+
+    <!-- Your CSS -->
+    <link data-trunk rel="css" href="index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import init from "/forest24/forest24.js";
+      init();
+    </script>
+  </body>
+</html>

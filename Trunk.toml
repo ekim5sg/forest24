@@ -1,0 +1,9 @@
+[build]
+target = "index.html"
+dist = "dist"
+filehash = false
+public_url = "/forest24/"
+
+[[copy]]
+source = "sounds"
+dest   = "sounds"
